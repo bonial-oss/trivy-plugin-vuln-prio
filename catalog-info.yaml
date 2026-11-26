@@ -14,11 +14,12 @@ metadata:
     - title: GitHub project
       url: https://github.com/bonial-oss/trivy-plugin-vuln-prio
   name: trivy-plugin-vuln-prio
+  namespace: bonial-oss
   tags:
     - go
     - open-source
     - security
 spec:
   lifecycle: experimental
-  owner: platform-engineering
+  owner: group:default/platform-engineering
   type: tool
